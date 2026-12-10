@@ -7,7 +7,7 @@ def greet():
         "result":"Everything is fine"
     }
 
-@app.get("/add")
+@app.post("/add")
 def add (a:int,b:int):
     return{
         "addition":a+b
